@@ -1,0 +1,1 @@
+"As someone entering the Irish data job market, especially considering Data Analyst and Data Engineer paths, where are my opportunities, what skills should I prioritise, which employers should I target, and where should I look for those jobs?”
