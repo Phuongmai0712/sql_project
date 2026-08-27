@@ -232,3 +232,7 @@ ORDER BY job_count DESC;
 Comment:
 - BeBee Ireland, LinkedIn, and Trabajo.org alone account for roughly half of all Irish postings, followed by Indeed and IrishJobs.ie
 */
+
+select count(*) from job_postings_fact
+where job_title_short like 'Data Analyst'
+and job_country = 'Ireland'

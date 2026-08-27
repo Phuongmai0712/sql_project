@@ -62,3 +62,4 @@ Insights:
 - BeBee Ireland & LinkedIn provide the largest pool of opportunities and should be the primary job-search channels
 - The largest sources had relatively low explicit early-career percentages (BeBee: 2.7%, LinkedIn: 2.6%, Trabajo.org: 3.1%), but still contain greatest number of early-career opportunities.
 - IrishJobs.ie stands out for remote opportunities (44.8%)
+*/

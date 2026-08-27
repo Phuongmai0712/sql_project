@@ -150,3 +150,4 @@ Insights:
 - DA doesn't show too much difference in skill required bw stages. Building dashboard, SQL, Python and cloud awareness could help bridge the gap between entry-level and experienced analyst roles.
 - DE shows a clearer technical progress path: SQL & Python are more emphasized in higher stage.
 The largest progression gaps appear in infrastructure and cloud technologies: AWS, Kafka, Kubernetes
+*/

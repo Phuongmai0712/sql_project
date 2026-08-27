@@ -40,9 +40,3 @@ FROM classified_jobs
 GROUP BY month_posted
 ORDER BY month_posted;
 
-
-
-/*
-Insights:
-
-*/
